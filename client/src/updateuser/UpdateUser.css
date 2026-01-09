@@ -1,0 +1,37 @@
+.updateUser {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+.updateUser h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.updateUser form {
+  display: flex;
+  flex-direction: column;
+}
+.updateUser label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+.updateUser input {
+  margin-bottom: 15px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+.updateUser button {
+  padding: 10px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.updateUser button:hover {
+  background-color: #218838;
+}

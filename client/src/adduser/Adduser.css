@@ -1,0 +1,47 @@
+.adduser {
+  background-color: white;
+  width: 40%;
+  margin: 50px auto;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.065);
+}
+.adduser h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.adduser form {
+  display: flex;
+  flex-direction: column;
+}
+.adduser form label {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+.adduser form input {
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.adduser form button {
+  padding: 10px;
+  background-color: darkcyan;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.adduser form button:hover {
+  background-color: cadetblue;
+}
+.adduser .successMessage {
+  color: green;
+  text-align: center;
+  margin-top: 20px;
+}
+.adduser .errorMessage {
+  color: red;
+  text-align: center;
+  margin-top: 20px;
+}
